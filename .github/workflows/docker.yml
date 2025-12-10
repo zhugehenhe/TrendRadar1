@@ -15,7 +15,7 @@ on:
         options:
           - all
           - crawler
-          - mcp
+          - mcp 
 
 env:
   REGISTRY: docker.io
